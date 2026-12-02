@@ -134,14 +134,14 @@ Disallow: /
 
 Please note that this blocklist is intended for informational purposes only. Despite the provoking project name, it's fine to disallow web crawling and protect content ownership. 
 
-## 2026-11 update
+## 2026-12 update
 
 
 ### Category: Press
 
 - Scanned: 66
-- ✅ Passing: 29 %
-- 🔐 Blocked: 71 %
+- ✅ Passing: 26 %
+- 🔐 Blocked: 74 %
 - ❓ Unknown: 0 %
 
 | Name | Country | Status |
@@ -159,7 +159,7 @@ Please note that this blocklist is intended for informational purposes only. Des
 | [Daily Express](https://www.express.co.uk) | 🇬🇧 | 🔐 |
 | [Washington Post](https://www.washingtonpost.com) | 🇺🇸 | 🔐 |
 | [USA Today](https://www.usatoday.com) | 🇺🇸 | 🔐 |
-| [Fox News](https://www.foxnews.com) | 🇺🇸 | ✅ |
+| [Fox News](https://www.foxnews.com) | 🇺🇸 | 🔐 |
 | [ABC News](https://abcnews.go.com) | 🇺🇸 | 🔐 |
 | [NBC News](https://www.nbcnews.com) | 🇺🇸 | 🔐 |
 | [CBS News](https://www.cbsnews.com) | 🇺🇸 | 🔐 |
@@ -191,7 +191,7 @@ Please note that this blocklist is intended for informational purposes only. Des
 | [France 24](https://www.france24.com) | 🇫🇷 | 🔐 |
 | [BFMTV](https://www.bfmtv.com) | 🇫🇷 | 🔐 |
 | [CNews](https://www.cnews.fr) | 🇫🇷 | ✅ |
-| [Le Monde Diplomatique](https://www.monde-diplomatique.fr) | 🇫🇷 | ✅ |
+| [Le Monde Diplomatique](https://www.monde-diplomatique.fr) | 🇫🇷 | 🔐 |
 | [Mediapart](https://www.mediapart.fr) | 🇫🇷 | 🔐 |
 | [Courrier International](https://www.courrierinternational.com) | 🇫🇷 | 🔐 |
 | [Brut](https://www.brut.media) | 🇫🇷 | ✅ |
@@ -323,8 +323,8 @@ Please note that this blocklist is intended for informational purposes only. Des
 ### Category: Artist
 
 - Scanned: 42
-- ✅ Passing: 67 %
-- 🔐 Blocked: 26 %
+- ✅ Passing: 60 %
+- 🔐 Blocked: 33 %
 - ❓ Unknown: 7 %
 
 | Name | Country | Status |
@@ -332,7 +332,7 @@ Please note that this blocklist is intended for informational purposes only. Des
 | [Michael Jackson](https://www.michaeljackson.com) | 🇺🇸 | 🔐 |
 | [Madonna](https://www.madonna.com) | 🇺🇸 | ✅ |
 | [Taylor Swift](https://www.taylorswift.com) | 🇺🇸 | 🔐 |
-| [Rihanna](https://www.rihanna.com) | 🇺🇸 | ✅ |
+| [Rihanna](https://www.rihanna.com) | 🇺🇸 | 🔐 |
 | [Bruno Mars](https://www.brunomars.com) | 🇺🇸 | ✅ |
 | [Justin Bieber](https://www.justinbiebermusic.com) | 🇺🇸 | 🔐 |
 | [Beyoncé](https://www.beyonce.com) | 🇺🇸 | ✅ |
@@ -349,11 +349,11 @@ Please note that this blocklist is intended for informational purposes only. Des
 | [Usher](https://www.usherworld.com) | 🇺🇸 | 🔐 |
 | [Stromae](https://www.stromae.com) | 🇧🇪 | ✅ |
 | [Aya Nakamura](https://www.ayanakamura.fr) | 🇫🇷 | ❓ |
-| [Soprano](https://www.soprano-lesite.fr) | 🇫🇷 | ✅ |
+| [Soprano](https://www.soprano-lesite.fr) | 🇫🇷 | 🔐 |
 | [Johnny Hallyday](https://www.johnnyhallyday.com) | 🇫🇷 | ✅ |
 | [Grand Corps Malade](https://www.grandcorpsmalade.fr) | 🇫🇷 | ✅ |
 | [Zaho](https://zahomusic.com) | 🇫🇷 | ✅ |
-| [Jean Louis Aubert](https://www.jeanlouisaubert.com) | 🇫🇷 | ✅ |
+| [Jean Louis Aubert](https://www.jeanlouisaubert.com) | 🇫🇷 | 🔐 |
 | [Camelia Jordana](https://www.cameliajordana.com) | 🇫🇷 | ❓ |
 | [Indochine](https://indo.fr) | 🇫🇷 | ✅ |
 | [Tryo](https://tryo.com) | 🇫🇷 | ✅ |
@@ -396,13 +396,13 @@ Please note that this blocklist is intended for informational purposes only. Des
 | ---- | ------- | ------ |
 | [Google Scholar](https://scholar.google.com) | 🌍 | 🔐 |
 | [Sci-Hub](https://sci-hub.se) | 🌍 | ❓ |
-| [PubPeer](https://pubpeer.com) | 🌍 | 🔐 |
-| [Scopus](https://www.scopus.com) | 🇳🇱 | ✅ |
+| [PubPeer](https://pubpeer.com) | 🌍 | ✅ |
+| [Scopus](https://www.scopus.com) | 🇳🇱 | 🔐 |
 | [Elsevier](https://www.elsevier.com) | 🇳🇱 | ✅ |
 | [ScienceDirect](https://www.sciencedirect.com) | 🇳🇱 | ✅ |
 | [MDPI](https://www.mdpi.com) | 🇨🇭 | ✅ |
 | [Springer](https://www.springer.com) | 🇩🇪 | ✅ |
-| [Wiley](https://www.wiley.com) | 🇺🇸 | 🔐 |
+| [Wiley](https://www.wiley.com) | 🇺🇸 | ✅ |
 | [American Chemical Society](https://www.acs.org) | 🇺🇸 | ✅ |
 | [PubMed](https://pubmed.ncbi.nlm.nih.gov) | 🇺🇸 | ✅ |
 | [Academia](https://www.academia.edu) | 🇺🇸 | 🔐 |
@@ -411,13 +411,13 @@ Please note that this blocklist is intended for informational purposes only. Des
 | [American Physical Society](https://www.aps.org) | 🇺🇸 | ✅ |
 | [Mendeley](https://www.mendeley.com) | 🇬🇧 | ✅ |
 | [Nature](https://www.nature.com) | 🇬🇧 | 🔐 |
-| [Taylor <RESULT> Francis](https://www.taylorandfrancis.com) | 🇬🇧 | ✅ |
+| [Taylor <RESULT> Francis](https://www.taylorandfrancis.com) | 🇬🇧 | ❓ |
 | [Oxford University Press](https://www.oup.com) | 🇬🇧 | ✅ |
 | [Cambridge University Press](https://www.cambridge.org) | 🇬🇧 | 🔐 |
 | [Royal Society of Chemistry](https://www.rsc.org) | 🇬🇧 | ✅ |
-| [ResearchGate](https://www.researchgate.net) | 🇩🇪 | ✅ |
+| [ResearchGate](https://www.researchgate.net) | 🇩🇪 | 🔐 |
 | [BNF](https://www.bnf.fr) | 🇫🇷 | ✅ |
-| [Cairn](https://www.cairn.info) | 🇫🇷 | ❓ |
+| [Cairn](https://www.cairn.info) | 🇫🇷 | ✅ |
 | [Persee](https://www.persee.fr) | 🇫🇷 | ✅ |
 | [Gallica](https://gallica.bnf.fr) | 🇫🇷 | ✅ |
 | [HAL](https://hal.archives-ouvertes.fr) | 🇫🇷 | 🔐 |
@@ -439,8 +439,8 @@ Please note that this blocklist is intended for informational purposes only. Des
 ### Category: Other content
 
 - Scanned: 19
-- ✅ Passing: 58 %
-- 🔐 Blocked: 42 %
+- ✅ Passing: 47 %
+- 🔐 Blocked: 53 %
 - ❓ Unknown: 0 %
 
 | Name | Country | Status |
@@ -458,12 +458,12 @@ Please note that this blocklist is intended for informational purposes only. Des
 | [Getty Images](https://www.gettyimages.com) | 🇺🇸 | ✅ |
 | [Shutterstock](https://www.shutterstock.com) | 🇺🇸 | 🔐 |
 | [Adobe Stock](https://stock.adobe.com) | 🇺🇸 | 🔐 |
-| [Unsplash](https://unsplash.com) | 🇨🇦 | ✅ |
+| [Unsplash](https://unsplash.com) | 🇨🇦 | 🔐 |
 | [Pexels](https://www.pexels.com) | 🇩🇪 | 🔐 |
 | [Pixabay](https://www.pixabay.com) | 🇩🇪 | 🔐 |
 | [Flickr](https://www.flickr.com) | 🇺🇸 | 🔐 |
 | [500px](https://500px.com) | 🇨🇦 | ✅ |
-| [Giphy](https://giphy.com) | 🇺🇸 | ✅ |
+| [Giphy](https://giphy.com) | 🇺🇸 | 🔐 |
 
 ### Category: Other
 

@@ -1,0 +1,49 @@
+# robots.txt
+# @url: https://www.monde-diplomatique.fr
+# @generator: spip 4.4.32
+# @template: plugins-dist/dist/nursit/ariel/robots.txt.html
+
+user-agent: *
+allow: /local/cache-css/
+allow: /local/cache-js/
+noindex: /local/
+disallow: /ecrire/
+disallow: /lib/
+noindex: /plugins/
+noindex: /plugins-dist/
+noindex: /prive/
+noindex: /squelettes-dist/
+noindex: /squelettes/
+disallow: /oembed.api/
+disallow: /spip.php?action=*
+disallow: /spip.php?page=login*
+
+sitemap: https://www.monde-diplomatique.fr/sitemap.xml
+
+user-agent: bingbot
+crawl-delay: 1
+
+user-agent: semrushbot
+disallow: /
+
+user-agent: blexbot
+disallow: /
+
+user-agent: petalbot
+disallow: /
+
+user-agent: mj12bot
+disallow: /
+
+user-agent: paperlibot
+disallow: /
+
+user-agent: amazonbot
+disallow: /
+
+user-agent: ltx11
+disallow: /
+
+
+ 
+

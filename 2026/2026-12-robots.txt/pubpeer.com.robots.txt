@@ -1,0 +1,5 @@
+user-agent: *
+# images streamed from r2 through php. each new url is a cache miss (#1257).
+disallow: /storage/
+disallow: /imgs/
+disallow: /avatar-silhouettes/

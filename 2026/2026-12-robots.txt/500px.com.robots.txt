@@ -1,0 +1,14 @@
+user-agent: googlebot 
+disallow: /g/
+
+user-agent: sitebot
+disallow: /
+
+user-agent: yeti
+disallow: /
+
+# ai training preference (not a crawl rule): https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/
+user-agent: __usage_ai-training
+disallow: /
+
+sitemap: https://500px.com/sitemaps/sitemap_index.xml

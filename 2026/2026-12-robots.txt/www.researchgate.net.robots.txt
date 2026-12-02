@@ -1,0 +1,18 @@
+user-agent: applebot-extended
+disallow: /
+
+user-agent: googleother
+user-agent: googleother-image
+user-agent: googleother-video
+disallow: /
+
+user-agent: *
+allow: /
+disallow: /cdn-cgi/
+disallow: /connector/
+disallow: /plugins.
+disallow: /firststeps.
+disallow: /publicliterature.publicliterature.search.html
+disallow: /lite.publication.publicationrequestfulltextpromo.requestfulltext.html
+allow: /signup.signup.html$
+disallow: /signup.
