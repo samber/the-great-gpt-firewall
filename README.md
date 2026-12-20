@@ -464,6 +464,7 @@ Please note that this blocklist is intended for informational purposes only. Des
 | [Flickr](https://www.flickr.com) | 🇺🇸 | 🔐 |
 | [500px](https://500px.com) | 🇨🇦 | ✅ |
 | [Giphy](https://giphy.com) | 🇺🇸 | 🔐 |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ### Category: Other
 
